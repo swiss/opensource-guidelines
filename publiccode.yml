@@ -1,7 +1,7 @@
-publiccodeYmlVersion: 0.5.0
+publiccodeYmlVersion: 0.7.0
 name: Open Source Guidelines
 url: https://github.com/swiss/opensource-guidelines
-landingURL: https://www.bk.admin.ch/bk/de/home/digitale-transformation-ikt-lenkung/bundesarchitektur/open_source_software/hilfsmittel_oss.html
+landingURL: https://www.bk.admin.ch/oss-hilfsmittel
 softwareVersion: "1.0"
 releaseDate: 2024-10-02
 platforms:

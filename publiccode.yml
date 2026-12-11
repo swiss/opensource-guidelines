@@ -1,7 +1,7 @@
 publiccodeYmlVersion: 0.7.0
 name: Open Source Guidelines
 url: https://github.com/swiss/opensource-guidelines
-landingURL: https://www.bk.admin.ch/de/oss-hilfsmittel
+landingURL: https://www.bk.admin.ch/oss-hilfsmittel
 softwareVersion: "1.0"
 releaseDate: 2024-10-02
 platforms:
